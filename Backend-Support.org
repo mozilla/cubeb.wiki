@@ -7,13 +7,13 @@
 | WASAPI            | Tier-1          | Windows >= 7       |                                                  |
 | AudioTrack        | Tier-3          | Android < 2.3      | Was Tier-1, Firefox minimum Android version 4.1. |
 | OpenSL            | Tier-1          | Android >= 2.3     |                                                  |
-| AAudio            |                 | Android >= 8       | WIP (PR #559)                                    |
+| AAudio            |                 | Android >= 8       | opt-in, will be default when ready, prefer OpenSL|
 | sndio             | Tier-2          |                    |                                                  |
 | ALSA              | Tier-3          |                    |                                                  |
 | JACK              | Tier-3          |                    |                                                  |
 | Sun               | Tier-2          |                    |                                                  |
 | KAI               | Tier-3          |                    |                                                  |
-| OSS               |                 |                    | Abandoned WIP (PR #41)                           |
+| OSS               | Tier-2          |                    |                                                  |
 
 
 Tier-1: Actively maintained.  Should have CI coverage. Critical for Firefox.
